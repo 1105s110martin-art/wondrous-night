@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "x-groups": [
+    { "key": "move", "title": "行动手感" },
+    { "key": "vines", "title": "奇异草挣脱" },
+    { "key": "fall", "title": "瀑降" },
+    { "key": "atmos", "title": "夜色与光" },
+    { "key": "text", "title": "叙事" }
+  ],
+  "properties": {
+    "move": {
+      "type": "object",
+      "properties": {
+        "walkSpeed": { "type": "number", "default": 190, "minimum": 80, "maximum": 400, "x-control": "slider", "x-step": 10, "x-label": "行走速度", "x-order": 1 },
+        "chargeRate": { "type": "number", "default": 1.6, "minimum": 0.5, "maximum": 4, "x-control": "slider", "x-step": 0.1, "x-label": "蓄力速度", "x-order": 2 },
+        "chargeMax": { "type": "number", "default": 1, "minimum": 0.5, "maximum": 1, "x-control": "slider", "x-step": 0.05, "x-label": "蓄力上限", "x-order": 3, "x-hidden": true },
+        "jumpMaxDist": { "type": "number", "default": 300, "minimum": 180, "maximum": 460, "x-control": "slider", "x-step": 10, "x-label": "满蓄力跳跃距离", "x-order": 4 }
+      }
+    },
+    "vines": {
+      "type": "object",
+      "properties": {
+        "tightenRate": { "type": "number", "default": 0.10, "minimum": 0.05, "maximum": 0.4, "x-control": "slider", "x-step": 0.01, "x-label": "藤蔓收紧速度", "x-order": 1 },
+        "struggleGain": { "type": "number", "default": 0.16, "minimum": 0.05, "maximum": 0.35, "x-control": "slider", "x-step": 0.005, "x-label": "每次挣扎收益", "x-order": 2 }
+      }
+    },
+    "fall": {
+      "type": "object",
+      "properties": {
+        "fallSpeed": { "type": "number", "default": 300, "minimum": 150, "maximum": 600, "x-control": "slider", "x-step": 10, "x-label": "下落速度", "x-order": 1 },
+        "driftSpeed": { "type": "number", "default": 320, "minimum": 150, "maximum": 600, "x-control": "slider", "x-step": 10, "x-label": "左右平移速度", "x-order": 2 },
+        "rockDensity": { "type": "number", "default": 1, "minimum": 0.3, "maximum": 2, "x-control": "slider", "x-step": 0.1, "x-label": "石头密度", "x-order": 3 },
+        "maxHits": { "type": "number", "default": 3, "minimum": 1, "maximum": 8, "x-control": "slider", "x-step": 1, "x-label": "可承受撞击次数", "x-order": 4 }
+      }
+    },
+    "atmos": {
+      "type": "object",
+      "properties": {
+        "ambient": { "type": "number", "default": 0.55, "minimum": 0.2, "maximum": 1, "x-control": "slider", "x-step": 0.05, "x-label": "环境亮度", "x-order": 1 },
+        "heartGlow": { "type": "number", "default": 1, "minimum": 0.2, "maximum": 2.5, "x-control": "slider", "x-step": 0.1, "x-label": "心脏光强度", "x-order": 2 },
+        "heartPulse": { "type": "number", "default": 1.6, "minimum": 0.6, "maximum": 3.5, "x-control": "slider", "x-step": 0.1, "x-label": "心跳周期(秒)", "x-order": 3 },
+        "fireflies": { "type": "number", "default": 18, "minimum": 0, "maximum": 60, "x-control": "slider", "x-step": 1, "x-label": "萤火虫数量", "x-order": 4 }
+      }
+    },
+    "text": {
+      "type": "object",
+      "properties": {
+        "typeSpeed": { "type": "number", "default": 34, "minimum": 8, "maximum": 90, "x-control": "slider", "x-step": 2, "x-label": "文字浮现速度(字/秒)", "x-order": 1 }
+      }
+    }
+  }
+}

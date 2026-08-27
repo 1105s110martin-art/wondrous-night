@@ -1,0 +1,15 @@
+{
+  "key": "xiaoling_walk",
+  "spritesheet": "assets/animations/xiaoling_walk.png",
+  "frameWidth": 530,
+  "frameHeight": 846,
+  "frameCount": 4,
+  "columns": 2,
+  "rows": 2,
+  "loop": true,
+  "startFrame": 0,
+  "endFrame": 3,
+  "repeat": -1,
+  "prompt": "Young woman walking to the right, four-frame walk cycle: frame 1 right leg stretched forward in a full stride, left arm swung forward; frame 2 both legs crossing beneath the body, torso at its highest point; frame 3 left leg stretched forward in a full stride, right arm swung forward; frame 4 both legs crossing again. Arms always swing opposite to the legs, skirt hem and hair shift clearly each frame. Strict flat side view facing right, same camera as reference. same character design, colors and scale in every frame, full figure. No rotation, no background.",
+  "generatedAt": "2026-08-27T04:35:26.135775+00:00"
+}

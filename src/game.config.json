@@ -1,0 +1,27 @@
+{
+  "move": {
+    "walkSpeed": 190,
+    "chargeMax": 1.0,
+    "chargeRate": 1.6,
+    "jumpMaxDist": 300
+  },
+  "vines": {
+    "tightenRate": 0.1,
+    "struggleGain": 0.16
+  },
+  "fall": {
+    "fallSpeed": 300,
+    "driftSpeed": 320,
+    "rockDensity": 1.0,
+    "maxHits": 3
+  },
+  "atmos": {
+    "ambient": 0.55,
+    "heartGlow": 1.0,
+    "heartPulse": 1.6,
+    "fireflies": 18
+  },
+  "text": {
+    "typeSpeed": 34
+  }
+}
